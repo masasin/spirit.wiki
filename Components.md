@@ -19,7 +19,7 @@ Note that, at the time of writing, there was no way to programmatically start an
 As such, this operation must still be done manually.
 
 ### [[Data analysis and visualization]]
-The [`src/analysis`](../blob/master/src/analysis) directory contains a tool to properly load and parse the generated CSV files; it is not called directly. It is also possible to perform Bayesian Estimation Supercedes the *t* test (BEST) and *t* test analysis.
+The [`src/analysis`](../blob/master/src/analysis) directory contains a tool to properly load and parse the generated CSV files; it is not called directly. It is also possible to perform Bayesian Estimation Supersedes the *t* test (BEST) and *t* test analysis.
 
 The [`src/visualization`](../blob/master/src/visualization) directory contains [`latexify.py`](../blob/master/src/visualization/latexify.py), a lightweight `matplotlib` wrapper which allows easier figure generation and `.pgf` plot exporting; [`plot_tools.py`](../blob/master/src/visualization/plot_tools.py), which provides convenience functions for the various types of plots to be generated; and [`plot_thesis.py`](../blob/master/src/visualization/plot_thesis.py), which creates the actual plots.
 

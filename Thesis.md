@@ -35,7 +35,7 @@ Currently, the only flowchart is in [`img/flowchart.dot`](../blob/master/reports
 
 ## Building
 Before building, please run the analysis suite.
-Then, generate the PGF plots to be included by running [`plot_thesis.py`](../blob/master/src/visualization/generate_thesis_plots).
+Then, generate the PGF plots to be included by running [`generate_thesis_plots`](../blob/master/src/visualization/generate_thesis_plots).
 
 On first build, you need to use `make full` to generate the necessary files.
 For changes in the glossary to be reflected, `make refs` needs to be run.

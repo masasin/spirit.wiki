@@ -11,7 +11,7 @@ Note that this code is extremely messy since it was my first time making somethi
 [`config.py`](../blob/master/src/data/config.py) contains the configuration options for all the data collection tools.
 By default, bagfiles and survey data are stored in [`data/raw`](../blob/master/data/raw), while the CSV data is stored in [`data/interim`](../blob/master/data/interim).
 
-[`record_bag.py`](../blob/master/src/data/record_bag.py) and [`bag_to_csv.py`](../blob/master/src/data/bag_to_csv.py)` can only be used from inside the Docker container.
+[`record_bag.py`](../blob/master/src/data/record_bag.py) and [`bag_to_csv.py`](../blob/master/src/data/bag_to_csv.py) can only be used from inside the Docker container.
 
 ## Checklist
 * [ ] If you will be recording the screen and camera input, make sure OBS is set up properly prior to running the experiment.

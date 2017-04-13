@@ -17,7 +17,7 @@ Suggested improvements and known bugs are on the [issues](https://github.com/mas
 If you find something that interests you, submit your own issue, or create a pull request that I could merge.
 
 ## Licensing
-* The SPIRIT software, as well as the code used for data collection and analysis, are licensed under the [MIT License](LICENSE).
+* The SPIRIT software, as well as the code used for data collection and analysis, are licensed under the [MIT License](../blob/master/LICENSE).
 * The thesis is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](../blob/master/reports/thesis/LICENSE.md).
 
 Permissions beyond the scope of these licenses are administered by Jean Nassar. Please contact jeannassar5+licensing@gmail.com for more information.

@@ -61,11 +61,11 @@ In order to run the system:
   * [ ] Run the following commands to enable the necessary packages inside the work environment:
     * [ ] `workon spirit`
     * [ ] Enable global site-packages with `toggleglobalsitepackages` if necessary. Rerun the command if you see "Disabled global site-packages".
-  * [ ] Set appropriate values in the `config/launch_params.yaml` file. (Optional)
-  * [ ] Regenerate the launch files: `config/regenerate_launch_files.py`.
+  * [ ] Set appropriate values in the [`config/launch_params.yaml`](../../blob/master/src/ros/spirit/config/launch_params.yaml) file. (Optional)
+  * [ ] Regenerate the launch files: [`config/regenerate_launch_files.py`](../../blob/master/src/ros/spirit/config/regenerate_launch_files.py).
 * [ ] Launch the system: `roslaunch spirit spirit.launch`.
 
-> **Note:** Regeneration and launch have been added into a `run` script.
+> **Note:** Regeneration and launch can be run at once using [`./run`](../../blob/master/src/ros/spirit/run).
 * [ ] <a name="checklist-collect-data" />If you want to collect data, start the collection according to the [data collection readme](Data-collection#checklist).
 * [ ] Ensure that:
   * [ ] A live camera feed is displayed. (depends on configuration)

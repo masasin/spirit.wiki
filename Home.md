@@ -2,24 +2,13 @@
 
 This is my Masters research project.
 I built a novel interface for the teleoperation of quadrotors, which allows the operator to have a third-person perspective of flight operations using only pose information and a monocular camera.
+In this case, the pose was obtained from a motion capture system, but this can easily be changed.
 
-This implementation relies on a motion capture (mocap) setup to obtain the position and orientation, but it should work with any other methods, including but not limited to: RT-SLAM, LSD-SLAM, visual odometry, and distance sensors.
-Changing the localization method would enable the system to be used outdoors.
-
-## Table of Contents
-
-* [Structure](#structure)
-  * [Data retention](#data-retention)
-* [Contribution](#contribution)
-* [Licensing](#licensing)
-
-
-## Structure
 This repository utilizes a slightly modified version of Driven Data's [data science cookiecutter template](https://drivendata.github.io/cookiecutter-data-science/).
 As a structure used by various projects, it should allow for easier reusability and sharing among groups.
 It also helps with the reproducability of the data pipleine, and the collection of all pieces in one place.
 
-### Data retention
+## Data retention
 Due to privacy requirements at Kyoto University, the data is not included in this repository.
 If necessary, it may be acquired by contacting Prof Takahiro Endo at the Mechatronics Laboratory at endo@me.kyoto-u.ac.jp.
 

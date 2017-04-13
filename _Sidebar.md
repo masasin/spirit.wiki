@@ -4,10 +4,10 @@
   * [Docker](Environment-Setup#docker)
   * [LaTeX](Environment-Setup#latex)
 * [Components](Components)
-  * [SPIRIT](Spirit)
-  * [Data collection](Data-collection)
-  * [Data analysis and visualization](Data-analysis-and-visualization)
-  * [Thesis](Thesis)
+  * [[SPIRIT]]
+  * [[Data collection]]
+  * [[Data analysis and visualization]]
+  * [[Thesis]]
 * [Data retention](Home#data-retention)
 * [Contribution](Home#contribution)
 * [Licensing](Home#licensing)

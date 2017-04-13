@@ -8,5 +8,6 @@
   * [Data collection](Data-collection)
   * [Data analysis and visualization](Data-analysis-and-visualization)
   * [Thesis](Thesis)
-* [Contribution](#contribution)
-* [Licensing](#licensing)
+* [Data retention](Home#data-retention)
+* [Contribution](Home#contribution)
+* [Licensing](Home#licensing)

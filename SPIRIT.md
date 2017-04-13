@@ -1,6 +1,10 @@
 # SPIRIT (Subimposed Past Image Records Implemented for Teleoperation)
 
-This is my Masters research project, and can be found [on Github](..).
+The crux of the project.
+It lives in the [`src/ros/spirit`](../blob/master/src/ros/spirit) directory, and contains the entire ROS portion. 
+
+In order to run it, follow the [checklist](#checklist) on this page.
+Note that this does not attempt to gather any data, but instead enables the user to interface with the motion capture system and fly the drone.
 
 ## Table of Contents
 * [Checklist](#checklist)

@@ -7,6 +7,7 @@ The text is set in 10pt in Linux Libertine O.
 The other fonts used include Linux Biolinum O, `Deja Vu Sans Mono`, and IPA Mincho (明朝).
 
 All the files for the thesis are contained in the [`reports/thesis`](../blob/master/reports/thesis) directory.
+See the [setup](Environment-setup#latex) page for information on setting up the environment on your computer.
 
 ## Table of Contents
 

@@ -1,6 +1,6 @@
 # SPIRIT (Subimposed Past Image Records Implemented for Teleoperation)
 
-This is my Masters research project, and can be found [on Github](https://github.com/masasin/spirit).
+This is my Masters research project, and can be found [on Github](../..).
 
 ## Table of Contents
 * [Checklist](#checklist)

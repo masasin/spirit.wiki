@@ -66,7 +66,7 @@ In order to run the system:
 * [ ] Launch the system: `roslaunch spirit spirit.launch`.
 
 > **Note:** Regeneration and launch have been added into a `run` script.
-* [ ] <a name="checklist-collect-data" />If you want to collect data, start the collection according to the [data collection readme](readme_data.md#checklist).
+* [ ] <a name="checklist-collect-data" />If you want to collect data, start the collection according to the [data collection readme](Data-collection#checklist).
 * [ ] Ensure that:
   * [ ] A live camera feed is displayed. (depends on configuration)
   * [ ] The past image feed is displayed. (depends on configuration)
@@ -76,7 +76,7 @@ In order to run the system:
   * [ ] Tap the Emergency button (default is R1). The drone lights should turn red momentarily, and the status should change to Emergency.
 * [ ] Launch the drone and fly. Tap the Takeoff button to take off, and the Land button to land. Use the Emergency button in emergencies. Tap the Arrived button to indicate that you believe that you are at the target.
 * [ ] <a name="safe-drone" ></a>After landing:
-  * [ ] Stop any recording of data. [[checklist]](readme_data.md#checklist-stop-collection)
+  * [ ] [Stop any recording of data.](Data-collection#checklist-stop-collection)
   * [ ] Press Ctrl+C on the keyboard in the correct terminal to stop ROS.
   * [ ] Retrieve the drone.
   * [ ] Disconnect and charge the battery.

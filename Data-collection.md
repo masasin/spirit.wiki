@@ -13,6 +13,10 @@ By default, bagfiles and survey data are stored in [`data/raw`](../blob/master/d
 
 [`record_bag.py`](../blob/master/src/data/record_bag.py) and [`bag_to_csv.py`](../blob/master/src/data/bag_to_csv.py) can only be used from inside the Docker container.
 
+The experimentation phase also included video recording using OBS.
+Note that, at the time of writing, there was no way to programmatically start and stop a recording session.
+As such, this operation must still be done manually.
+
 ## Checklist
 * [ ] If you will be recording the screen and camera input, make sure OBS is set up properly prior to running the experiment.
   * Set a hotkey which would allow you to start and stop recording, so that you don't need to switch to the application.

@@ -1,5 +1,4 @@
-* [Structure](#structure)
-  * [Data retention](#data-retention)
+* [Overview](Overview)
 * [Environment Setup](Environment-Setup)
   * [Python](Environment-Setup#python)
   * [Docker](Environment-Setup#docker)

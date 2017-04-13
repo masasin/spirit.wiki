@@ -5,7 +5,7 @@ They do not get updated, and may lag behind the latest changes in structure or d
 
 ### [[SPIRIT]]
 The crux of the project.
-It lives in the [`src/ros/spririt`](../blob/master/src/ros/spirit) directory, and contains the entire ROS portion. 
+It lives in the [`src/ros/spirit`](../blob/master/src/ros/spirit) directory, and contains the entire ROS portion. 
 
 In order to run it, follow the [checklist](Spirit#checklist) on the [SPIRIT page](SPIRIT).
 Note that this does not attempt to gather any data, but instead enables the user to interface with the motion capture system and fly the drone.
